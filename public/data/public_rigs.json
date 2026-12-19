@@ -1,0 +1,4185 @@
+{
+  "updatedAt": "2026-12-19T20:17:04+09:00",
+  "sources": [
+    {
+      "brand": "GALLERIA",
+      "ok": true,
+      "count": 17,
+      "fetchedAt": "2026-12-19T20:17:04+09:00"
+    },
+    {
+      "brand": "NEXTGEAR/G TUNE",
+      "ok": true,
+      "count": 177,
+      "fetchedAt": "2026-12-19T20:17:04+09:00"
+    }
+  ],
+  "sales": [
+    {
+      "brand": "GALLERIA",
+      "name": "対象新品パソコンのメモリ16GB➡32GBアップグレードが半額‼",
+      "endsAt": "2026-12-25T10:59:00+09:00",
+      "url": "https://www.dospara.co.jp/event/pc-purchase-support.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "新品パソコンと同時購入で指定モニターが半額！",
+      "endsAt": "2026-12-25T10:59:00+09:00",
+      "url": "https://www.dospara.co.jp/event/pc-monitor-set.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "AMD フォトグランプリ 2026",
+      "endsAt": "2026-12-26T23:59:00+09:00",
+      "url": "https://amd-heroes.jp/sp/Photo_campaign_2026Q4/"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "GALLERIA WINTER CAMPAIGN",
+      "endsAt": "2027-01-05T10:59:00+09:00",
+      "url": "https://www.dospara.co.jp/gamepc/galleria-winter-camp-2026.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "AMD 年末大感謝祭 2026",
+      "endsAt": "2027-01-16T23:59:00+09:00",
+      "url": "https://amd-heroes.jp/sp/Gaming_campaign_2026Q4/"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "12月18日（金）更新 PCパーツ セットがお買い得！",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/contents/parts-set-discount.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "Intel® Holiday Bundleキャンペーン",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/contents/intel_holiday_2026.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "PCパーツ・周辺機器 数量限定週替わりSALE",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/event/diy_parts_accessory.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "VALORANT Challengers Japan 2026 大会協賛モデル",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/gamepc/valorant-challengers-japan.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "ゲームタイトルからパソコンを探そう",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/gamepc/search-for-pc-by-game-title.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "ドスパラポイントでSTEAMウォレットにチャージが出来る！",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/5info/cts_steam.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "パソコン売るならドスパラ！サードウェーブ製PC 買取金額最大10％ドスパラポイント還元",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/used-buy/app-pc-buyback-campaign-260901.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "三井住友カードショッピングクレジット 最大36回まで分割金利手数料0円",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/smbc-card"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "在庫限り！台数限定PC",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/products/all-item?cgid=all-item?q=%E5%8F%B0%E6%95%B0%E9%99%90%E5%AE%9A&lang=ja_JP&srule=03"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "数量限定！アウトレットPC",
+      "endsAt": null,
+      "url": "https://www.dospara.co.jp/event/pc-purchase-support.html#anchor-galleria"
+    }
+  ],
+  "models": [
+    {
+      "id": "dospara-MC20232",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R55-GD Ryzen 7 5700X搭載",
+      "code": "MC20232",
+      "price": 199980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC20232.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 199980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC27714",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
+      "code": "MC27714",
+      "price": 212980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC27714.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 212980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC25627",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56T8G-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
+      "code": "MC25627",
+      "price": 222980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC25627.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 222980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC19376",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56-GD Ryzen 7 5700X搭載",
+      "code": "MC19376",
+      "price": 229980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC19376.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 229980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC19377",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56-WL Ryzen 7 5700X搭載",
+      "code": "MC19377",
+      "price": 229980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC19377.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 229980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC20231",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56T8G-GD Ryzen 7 5700X搭載",
+      "code": "MC20231",
+      "price": 239980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC20231.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 239980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC25320",
+      "brand": "GALLERIA",
+      "name": "GALLERIA FGR7M-R56T8G-B Ryzen 7 5700X搭載",
+      "code": "MC25320",
+      "price": 269980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC25320.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 269980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC25585",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 7700/LEDファン標準搭載モデル",
+      "code": "MC25585",
+      "price": 332980,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC25585.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 332980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC19886",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 7700搭載",
+      "code": "MC19886",
+      "price": 349980,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC19886.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 349980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC20007",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-WL Ryzen 7 7700搭載",
+      "code": "MC20007",
+      "price": 349980,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC20007.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 349980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC25575",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 9700X/LEDファン標準搭載モデル",
+      "code": "MC25575",
+      "price": 352980,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC25575.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 352980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC19899",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 9700X搭載",
+      "code": "MC19899",
+      "price": 369980,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC19899.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC20020",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-WL Ryzen 7 9700X搭載",
+      "code": "MC20020",
+      "price": 369980,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC20020.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC26410",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XA7R-R57-W Ryzen 7 9850X3D搭載 スペシャルエディション",
+      "code": "MC26410",
+      "price": 429980,
+      "cpu": "Ryzen 7 9850X3D",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC26410.html",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 429980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC26411",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XA7C-R57T-W Intel Core Ultra 7 270K Plus搭載 スペシャルエディション",
+      "code": "MC26411",
+      "price": 449980,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5070 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC26411.html",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC19355",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XDR7A-R57T-GD Ryzen 7 9800X3D搭載",
+      "code": "MC19355",
+      "price": 579980,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5070 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC19355.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 579980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "dospara-MC19923",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XDR7A-R58-GD Ryzen 7 9800X3D搭載",
+      "code": "MC19923",
+      "price": 669980,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5080",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC19923.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 669980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G5AB5BABW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G5A",
+      "code": "JGA5G5AB5BABW102DEC",
+      "price": 209800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 3050",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g5ab5babw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 209800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G50B5BADW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G50",
+      "code": "JGA5G50B5BADW102DEC",
+      "price": 219800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g50b5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 219800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G60B5BADW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G60",
+      "code": "JGA5G60B5BADW102DEC",
+      "price": 219800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g60b5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 219800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G60W5BADW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G60（ホワイト）",
+      "code": "JGA5G60W5BADW102DEC",
+      "price": 219800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g60w5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 219800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-EGA5G5AW5AABW101DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR EG-A5G5A（ホワイト）",
+      "code": "EGA5G5AW5AABW101DEC",
+      "price": 229900,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 3050",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-ega5g5aw5aabw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 229900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G6AB5BADW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G6A",
+      "code": "JGA5G6AB5BADW102DEC",
+      "price": 244800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g6ab5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 244800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G60B6BDDW103DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G60",
+      "code": "JGA5G60B6BDDW103DEC",
+      "price": 249800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g60b6bddw103dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 249800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G60W6BDDW103DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G60（ホワイト）",
+      "code": "JGA5G60W6BDDW103DEC",
+      "price": 249800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g60w6bddw103dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 249800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G60B5BBDW104DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G60",
+      "code": "JGA7G60B5BBDW104DEC",
+      "price": 249800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g60b5bbdw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 249800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G60W5BBDW104DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G60（ホワイト）",
+      "code": "JGA7G60W5BBDW104DEC",
+      "price": 249800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g60w5bbdw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 249800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7A6XB5BBDW104DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7A6X",
+      "code": "JGA7A6XB5BBDW104DEC",
+      "price": 274800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7a6xb5bbdw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 274800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G6AB5BBDW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G6A",
+      "code": "JGA7G6AB5BBDW102DEC",
+      "price": 274800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g6ab5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 274800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA5G6TB5BADW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A5G6T",
+      "code": "JGA5G6TB5BADW102DEC",
+      "price": 284900,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga5g6tb5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 284900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-HDA5G60B8ADDW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR HD-A5G60",
+      "code": "HDA5G60B8ADDW102DEC",
+      "price": 289800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-hda5g60b8addw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 289800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G6TB5BBDW103DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G6T",
+      "code": "JGA7G6TB5BBDW103DEC",
+      "price": 314800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g6tb5bbdw103dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 314800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-EGA7G6TW5ABDW101DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR EG-A7G6T（ホワイト）",
+      "code": "EGA7G6TW5ABDW101DEC",
+      "price": 319800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-ega7g6tw5abdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G70B5BBDW102DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G70",
+      "code": "JGA7G70B5BBDW102DEC",
+      "price": 319800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g70b5bbdw102dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G6TB6BDDW105DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G6T",
+      "code": "JGA7G6TB6BDDW105DEC",
+      "price": 339900,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g6tb6bddw105dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 339900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G70B6BDDW105DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G70",
+      "code": "JGA7G70B6BDDW105DEC",
+      "price": 349800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g70b6bddw105dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 349800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G6TB6BDDW106DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G6T",
+      "code": "JGA7G6TB6BDDW106DEC",
+      "price": 364800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g6tb6bddw106dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 364800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G70B6BFDW105DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G70",
+      "code": "JGA7G70B6BFDW105DEC",
+      "price": 364800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g70b6bfdw105dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 364800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G70B6BDDW106DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G70",
+      "code": "JGA7G70B6BDDW106DEC",
+      "price": 369800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g70b6bddw106dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G6TB5BBDW103DECVKET",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G6T（Vket推奨PC）",
+      "code": "JGA7G6TB5BBDW103DECVKET",
+      "price": 373800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g6tb5bbdw103decvket/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 373800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7G70B6BFDW106DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7G70",
+      "code": "JGA7G70B6BFDW106DEC",
+      "price": 404800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7g70b6bfdw106dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 404800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGI5G7LBHBFDW101DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-I5G7L",
+      "code": "JGI5G7LBHBFDW101DEC",
+      "price": 404800,
+      "cpu": "Core Ultra 5 245HX",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jgi5g7lbhbfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 404800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-JGA7A7XB6BFDW106DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-A7A7X",
+      "code": "JGA7A7XB6BFDW106DEC",
+      "price": 444800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RX 9070 XT",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jga7a7xb6bfdw106dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 444800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-HDA7A7XB8AFDW103DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR HD-A7A7X",
+      "code": "HDA7A7XB8AFDW103DEC",
+      "price": 529800,
+      "cpu": "Ryzen 7 9850X3D",
+      "gpu": "RX 9070 XT",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-hda7a7xb8afdw103dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 529800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60B5BADW102DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60",
+      "code": "DGA5G60B5BADW102DECWA",
+      "price": 224800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b5badw102decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 224800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60B5BADW103DECALWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60（ゲーミングデバイスセット）",
+      "code": "DGA5G60B5BADW103DECALWA",
+      "price": 259800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b5badw103decalwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 259800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60B5BADW102DECALWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60（G TUNEオリジナルデバイスセット）",
+      "code": "DGA5G60B5BADW102DECALWA",
+      "price": 274800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b5badw102decalwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 274800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60B8BFDW103DECRISE",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60",
+      "code": "DGI5G60B8BFDW103DECRISE",
+      "price": 274800,
+      "cpu": "Core Ultra 5 225",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60b8bfdw103decrise/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 274800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A50B5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A50",
+      "code": "DGA5A50B5BADW101DEC",
+      "price": 289800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a50b5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 289800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A50W5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A50（ホワイト）",
+      "code": "DGA5A50W5BADW101DEC",
+      "price": 289800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a50w5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 289800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G50B5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G50",
+      "code": "DGA5G50B5BADW101DEC",
+      "price": 289800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g50b5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 289800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G50W5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G50（ホワイト）",
+      "code": "DGA5G50W5BADW101DEC",
+      "price": 289800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g50w5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 289800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60B5BADW101DECAL",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60（G TUNEオリジナルデバイスセット）",
+      "code": "DGA5G60B5BADW101DECAL",
+      "price": 289800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b5badw101decal/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 289800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60B8BFDW103DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60",
+      "code": "DGI5G60B8BFDW103DECWA",
+      "price": 294800,
+      "cpu": "Core Ultra 5 225",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60b8bfdw103decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 294800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60B5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60",
+      "code": "DGA5G60B5BADW101DEC",
+      "price": 299800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 299800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60W5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60（ホワイト）",
+      "code": "DGA5G60W5BADW101DEC",
+      "price": 299800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60w5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 299800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A50B5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A50",
+      "code": "DGA7A50B5BBDW101DEC",
+      "price": 309800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a50b5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 309800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A50W5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A50（ホワイト）",
+      "code": "DGA7A50W5BBDW101DEC",
+      "price": 309800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a50w5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 309800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G50B5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G50",
+      "code": "DGA7G50B5BBDW101DEC",
+      "price": 309800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g50b5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 309800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G50W5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G50（ホワイト）",
+      "code": "DGA7G50W5BBDW101DEC",
+      "price": 309800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g50w5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 309800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A60B5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A60",
+      "code": "DGA5A60B5BADW101DEC",
+      "price": 314800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a60b5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 314800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A60W5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A60（ホワイト）",
+      "code": "DGA5A60W5BADW101DEC",
+      "price": 314800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a60w5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 314800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60B5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60",
+      "code": "DGA7G60B5BBDW101DEC",
+      "price": 314800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60b5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 314800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60W5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60（ホワイト）",
+      "code": "DGA7G60W5BBDW101DEC",
+      "price": 314800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60w5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 314800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A50B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A50",
+      "code": "DGA5A50B6BDDW101DEC",
+      "price": 319800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a50b6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A50W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A50（ホワイト）",
+      "code": "DGA5A50W6BDDW101DEC",
+      "price": 319800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a50w6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A6XB5BADW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A6X",
+      "code": "DGA5A6XB5BADW102DEC",
+      "price": 319800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a6xb5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A6XW5BADW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A6X（ホワイト）",
+      "code": "DGA5A6XW5BADW102DEC",
+      "price": 319800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a6xw5badw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G6AB5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G6A",
+      "code": "DGA5G6AB5BADW101DEC",
+      "price": 319800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g6ab5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G6AW5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G6A（ホワイト）",
+      "code": "DGA5G6AW5BADW101DEC",
+      "price": 319800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g6aw5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TB5BBDW102DECRISE",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T",
+      "code": "DGA7G6TB5BBDW102DECRISE",
+      "price": 319800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tb5bbdw102decrise/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 319800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G50B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G50",
+      "code": "DGA5G50B6BDDW101DEC",
+      "price": 324800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g50b6bddw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 324800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G50W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G50（ホワイト）",
+      "code": "DGA5G50W6BDDW101DEC",
+      "price": 324800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g50w6bddw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 324800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60B7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60",
+      "code": "DGI5G60B7BDDW101DEC",
+      "price": 329800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60b7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 329800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60W7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60（ホワイト）",
+      "code": "DGI5G60W7BDDW101DEC",
+      "price": 329800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60w7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 329800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6TB7BDDW102DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6T",
+      "code": "DGI5G6TB7BDDW102DECWA",
+      "price": 329800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6tb7bddw102decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 329800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60",
+      "code": "DGA5G60B6BDDW101DEC",
+      "price": 334800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 334800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G60W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60（ホワイト）",
+      "code": "DGA5G60W6BDDW101DEC",
+      "price": 334800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60w6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 334800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60B5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60",
+      "code": "DGA7A60B5BBDW101DEC",
+      "price": 334800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60b5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 334800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60W5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60（ホワイト）",
+      "code": "DGA7A60W5BBDW101DEC",
+      "price": 334800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60w5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 334800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AB5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A",
+      "code": "DGA7G6AB5BBDW101DEC",
+      "price": 339900,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6ab5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 339900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AW5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A（ホワイト）",
+      "code": "DGA7G6AW5BBDW101DEC",
+      "price": 339900,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6aw5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 339900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TB5BBDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T",
+      "code": "DGA7G6TB5BBDW101DECWA",
+      "price": 339900,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tb5bbdw101decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 339900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60B8BFDW103DECALWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60（G TUNEオリジナルデバイスセット）",
+      "code": "DGI5G60B8BFDW103DECALWA",
+      "price": 339900,
+      "cpu": "Core Ultra 5 225",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60b8bfdw103decalwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 339900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A60B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A60",
+      "code": "DGA5A60B6BDDW101DEC",
+      "price": 349800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a60b6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 349800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A60W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A60（ホワイト）",
+      "code": "DGA5A60W6BDDW101DEC",
+      "price": 349800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a60w6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 349800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G6AB6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G6A",
+      "code": "DGA5G6AB6BDDW101DEC",
+      "price": 354800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g6ab6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 354800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G6AW6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G6A（ホワイト）",
+      "code": "DGA5G6AW6BDDW101DEC",
+      "price": 354800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g6aw6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 354800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB5BBDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X",
+      "code": "DGA7A6XB5BBDW102DEC",
+      "price": 354800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 354800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XW5BBDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（ホワイト）",
+      "code": "DGA7A6XW5BBDW102DEC",
+      "price": 354800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xw5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 354800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A6XB6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A6X",
+      "code": "DGA5A6XB6BDDW102DEC",
+      "price": 359800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a6xb6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A6XW6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A6X（ホワイト）",
+      "code": "DGA5A6XW6BDDW102DEC",
+      "price": 359800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a6xw6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A50B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A50",
+      "code": "DGA7A50B6BDDW101DEC",
+      "price": 359800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a50b6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A50W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A50（ホワイト）",
+      "code": "DGA7A50W6BDDW101DEC",
+      "price": 359800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a50w6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G50B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G50",
+      "code": "DGA7G50B6BDDW101DEC",
+      "price": 359800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g50b6bddw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G50W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G50（ホワイト）",
+      "code": "DGA7G50W6BDDW101DEC",
+      "price": 359800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g50w6bddw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A60B7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A60",
+      "code": "DGI5A60B7BDDW101DEC",
+      "price": 359800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a60b7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A60W7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A60（ホワイト）",
+      "code": "DGI5A60W7BDDW101DEC",
+      "price": 359800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a60w7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G70B8BGDW102DECRISE",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G70",
+      "code": "DGI5G70B8BGDW102DECRISE",
+      "price": 359800,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g70b8bgdw102decrise/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 359800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6AB7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6A",
+      "code": "DGI5G6AB7BDDW101DEC",
+      "price": 364800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6ab7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 364800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6AW7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6A（ホワイト）",
+      "code": "DGI5G6AW7BDDW101DEC",
+      "price": 364800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6aw7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 364800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60",
+      "code": "DGA7G60B6BDDW101DEC",
+      "price": 369800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60b6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60（ホワイト）",
+      "code": "DGA7G60W6BDDW101DEC",
+      "price": 369800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60w6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TB5BBDW102DECALWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T（ゲーミングデバイスセット）",
+      "code": "DGA7G6TB5BBDW102DECALWA",
+      "price": 369800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tb5bbdw102decalwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A6XB7BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A6X",
+      "code": "DGI5A6XB7BDDW102DEC",
+      "price": 369800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a6xb7bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A6XW7BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A6X（ホワイト）",
+      "code": "DGI5A6XW7BDDW102DEC",
+      "price": 369800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a6xw7bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60B8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60",
+      "code": "DGI5G60B8BGDW101DEC",
+      "price": 369800,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60b8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G60W8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G60（ホワイト）",
+      "code": "DGI5G60W8BGDW101DEC",
+      "price": 369800,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g60w8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 369800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60B5BBDW101DECEFTP",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60（タルコフ動作確認済みPC）",
+      "code": "DGA7A60B5BBDW101DECEFTP",
+      "price": 373300,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60b5bbdw101deceftp/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 373300
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60B6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60",
+      "code": "DGA7A60B6BDDW101DEC",
+      "price": 379800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60b6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60W6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60（ホワイト）",
+      "code": "DGA7A60W6BDDW101DEC",
+      "price": 379800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60w6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60B6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60",
+      "code": "DGA7G60B6BFDW101DEC",
+      "price": 379800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60b6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60W6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60（ホワイト）",
+      "code": "DGA7G60W6BFDW101DEC",
+      "price": 379800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60w6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G60B7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G60",
+      "code": "DGI7G60B7BDDW101DEC",
+      "price": 379800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g60b7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G60W7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G60（ホワイト）",
+      "code": "DGI7G60W7BDDW101DEC",
+      "price": 379800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g60w7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G70B8BGDW102DECRISE",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G70（EC限定）",
+      "code": "DGI7G70B8BGDW102DECRISE",
+      "price": 379800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g70b8bgdw102decrise/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 379800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G50B6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G50",
+      "code": "DGA7G50B6BDDW102DEC",
+      "price": 384800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g50b6bddw102dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 384800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G50W6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G50（ホワイト）",
+      "code": "DGA7G50W6BDDW102DEC",
+      "price": 384800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5050",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g50w6bddw102dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 384800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TB5BBDW101DECALWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T（G TUNEオリジナルデバイスセット）",
+      "code": "DGA7G6TB5BBDW101DECALWA",
+      "price": 384800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tb5bbdw101decalwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 384800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G70B5BBDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G70",
+      "code": "DGA7G70B5BBDW101DECWA",
+      "price": 384800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g70b5bbdw101decwa/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 384800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB5BBDW101DECEFTP",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（タルコフ動作確認済みPC）",
+      "code": "DGA7A6XB5BBDW101DECEFTP",
+      "price": 389800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9060 XT",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb5bbdw101deceftp/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 389800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60B6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60",
+      "code": "DGA7A60B6BFDW101DEC",
+      "price": 394900,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60b6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60W6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60（ホワイト）",
+      "code": "DGA7A60W6BFDW101DEC",
+      "price": 394900,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60w6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60B6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60",
+      "code": "DGA7G60B6BDDW102DEC",
+      "price": 394900,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60b6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60W6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60（ホワイト）",
+      "code": "DGA7G60W6BDDW102DEC",
+      "price": 394900,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60w6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AB6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A",
+      "code": "DGA7G6AB6BDDW101DEC",
+      "price": 394900,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6ab6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AW6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A（ホワイト）",
+      "code": "DGA7G6AW6BDDW101DEC",
+      "price": 394900,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6aw6bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A60B8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A60",
+      "code": "DGI5A60B8BGDW101DEC",
+      "price": 394900,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a60b8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A60W8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A60（ホワイト）",
+      "code": "DGI5A60W8BGDW101DEC",
+      "price": 394900,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a60w8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6AB8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6A",
+      "code": "DGI5G6AB8BGDW101DEC",
+      "price": 394900,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6ab8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6AW8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6A（ホワイト）",
+      "code": "DGI5G6AW8BGDW101DEC",
+      "price": 394900,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6aw8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G60B8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G60",
+      "code": "DGI7G60B8BGDW101DEC",
+      "price": 394900,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g60b8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G60W8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G60（ホワイト）",
+      "code": "DGI7G60W8BGDW101DEC",
+      "price": 394900,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g60w8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 394900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB6BDDW103DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X",
+      "code": "DGA7A6XB6BDDW103DEC",
+      "price": 399800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb6bddw103dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 399800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XW6BDDW103DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（ホワイト）",
+      "code": "DGA7A6XW6BDDW103DEC",
+      "price": 399800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xw6bddw103dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 399800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AB6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A",
+      "code": "DGA7G6AB6BFDW101DEC",
+      "price": 399800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6ab6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 399800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AW6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A（ホワイト）",
+      "code": "DGA7G6AW6BFDW101DEC",
+      "price": 399800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6aw6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 399800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A6XB8BGDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A6X",
+      "code": "DGI5A6XB8BGDW102DEC",
+      "price": 399800,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a6xb8bgdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 399800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5A6XW8BGDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5A6X（ホワイト）",
+      "code": "DGI5A6XW8BGDW102DEC",
+      "price": 399800,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5a6xw8bgdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 399800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A60B7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A60",
+      "code": "DGI7A60B7BDDW101DEC",
+      "price": 404800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a60b7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 404800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A60W7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A60（ホワイト）",
+      "code": "DGI7A60W7BDDW101DEC",
+      "price": 404800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a60w7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 404800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A6XB6BDDW101DECEFTP",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A6X（タルコフ動作確認済みPC）",
+      "code": "DGA5A6XB6BDDW101DECEFTP",
+      "price": 409800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060 XT",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a6xb6bddw101deceftp/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60B6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60",
+      "code": "DGA7A60B6BDDW102DEC",
+      "price": 409800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60b6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60W6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60（ホワイト）",
+      "code": "DGA7A60W6BDDW102DEC",
+      "price": 409800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60w6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB6BFDW104DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X",
+      "code": "DGA7A6XB6BFDW104DEC",
+      "price": 409800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb6bfdw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XW6BFDW104DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（ホワイト）",
+      "code": "DGA7A6XW6BFDW104DEC",
+      "price": 409800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xw6bfdw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G6AB7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G6A",
+      "code": "DGI7G6AB7BDDW101DEC",
+      "price": 409800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g6ab7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G6AW7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G6A（ホワイト）",
+      "code": "DGI7G6AW7BDDW101DEC",
+      "price": 409800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g6aw7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AB6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A",
+      "code": "DGA7G6AB6BDDW102DEC",
+      "price": 414800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6ab6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 414800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AW6BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A（ホワイト）",
+      "code": "DGA7G6AW6BDDW102DEC",
+      "price": 414800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6aw6bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 414800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A60B6BDDW101DECEFTP",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A60（タルコフ動作確認済みPC）",
+      "code": "DGA5A60B6BDDW101DECEFTP",
+      "price": 419800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a60b6bddw101deceftp/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G6TB5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G6T",
+      "code": "DGA5G6TB5BADW101DEC",
+      "price": 419800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g6tb5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5G6TW5BADW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G6T（ホワイト）",
+      "code": "DGA5G6TW5BADW101DEC",
+      "price": 419800,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g6tw5badw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A7AB5BBDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A7A",
+      "code": "DGA7A7AB5BBDW102DEC",
+      "price": 419800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a7ab5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A7AW5BBDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A7A（ホワイト）",
+      "code": "DGA7A7AW5BBDW102DEC",
+      "price": 419800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RX 9070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a7aw5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6TB8BFDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6T",
+      "code": "DGI5G6TB8BFDW101DECWA",
+      "price": 419800,
+      "cpu": "Core Ultra 5 245K",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6tb8bfdw101decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6TW8BFDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6T（ホワイト）",
+      "code": "DGI5G6TW8BFDW101DECWA",
+      "price": 419800,
+      "cpu": "Core Ultra 5 245K",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6tw8bfdw101decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A60B8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A60",
+      "code": "DGI7A60B8BGDW101DEC",
+      "price": 419800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a60b8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A60W8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A60（ホワイト）",
+      "code": "DGI7A60W8BGDW101DEC",
+      "price": 419800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a60w8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A6XB7BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A6X",
+      "code": "DGI7A6XB7BDDW102DEC",
+      "price": 419800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a6xb7bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A6XW7BDDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A6X（ホワイト）",
+      "code": "DGI7A6XW7BDDW102DEC",
+      "price": 419800,
+      "cpu": "Core i7-14700F",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a6xw7bddw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 419800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB6BDDW104DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X",
+      "code": "DGA7A6XB6BDDW104DEC",
+      "price": 424800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb6bddw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 424800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XW6BDDW104DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（ホワイト）",
+      "code": "DGA7A6XW6BDDW104DEC",
+      "price": 424800,
+      "cpu": "Ryzen 7 7800X3D",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xw6bddw104dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 424800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A6XB8BGDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A6X",
+      "code": "DGI7A6XB8BGDW102DEC",
+      "price": 424800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a6xb8bgdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 424800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7A6XW8BGDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7A6X（ホワイト）",
+      "code": "DGI7A6XW8BGDW102DEC",
+      "price": 424800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7a6xw8bgdw102dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 424800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G6AB8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G6A",
+      "code": "DGI7G6AB8BGDW101DEC",
+      "price": 424800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g6ab8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 424800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G6AW8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G6A（ホワイト）",
+      "code": "DGI7G6AW8BGDW101DEC",
+      "price": 424800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g6aw8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 424800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60B6BFDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60",
+      "code": "DGA7G60B6BFDW102DEC",
+      "price": 429800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60b6bfdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 429800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G60W6BFDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G60（ホワイト）",
+      "code": "DGA7G60W6BFDW102DEC",
+      "price": 429800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g60w6bfdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 429800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G70B5BBDW101DECALWA",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G70（G TUNEオリジナルデバイスセット）",
+      "code": "DGA7G70B5BBDW101DECALWA",
+      "price": 429900,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g70b5bbdw101decalwa/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 429900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TB5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T",
+      "code": "DGA7G6TB5BBDW101DEC",
+      "price": 439800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tb5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 439800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TW5BBDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T（ホワイト）",
+      "code": "DGA7G6TW5BBDW101DEC",
+      "price": 439800,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tw5bbdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 439800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A7AB6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A7A",
+      "code": "DGA5A7AB6BDDW101DEC",
+      "price": 449900,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a7ab6bddw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA5A7AW6BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A7A（ホワイト）",
+      "code": "DGA5A7AW6BDDW101DEC",
+      "price": 449900,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a7aw6bddw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60B6BFDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60",
+      "code": "DGA7A60B6BFDW102DEC",
+      "price": 449900,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60b6bfdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A60W6BFDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A60（ホワイト）",
+      "code": "DGA7A60W6BFDW102DEC",
+      "price": 449900,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RX 9060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a60w6bfdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G70B5BBDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G70",
+      "code": "DGA7G70B5BBDW102DEC",
+      "price": 449900,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g70b5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G70W5BBDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G70（ホワイト）",
+      "code": "DGA7G70W5BBDW102DEC",
+      "price": 449900,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g70w5bbdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-FGA7A70G8BFDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE FG-A7A70",
+      "code": "FGA7A70G8BFDW101DECWA",
+      "price": 449900,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RX 9070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-fga7a70g8bfdw101decwa/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-FGA7G6TG8BDDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE FG-A7G6T",
+      "code": "FGA7G6TG8BDDW101DECWA",
+      "price": 449900,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-fga7g6tg8bddw101decwa/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 449900
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB6BFDW106DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X",
+      "code": "DGA7A6XB6BFDW106DEC",
+      "price": 454800,
+      "cpu": "Ryzen 7 9850X3D",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb6bfdw106dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 454800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XW6BFDW106DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（ホワイト）",
+      "code": "DGA7A6XW6BFDW106DEC",
+      "price": 454800,
+      "cpu": "Ryzen 7 9850X3D",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xw6bfdw106dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 454800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AB6BFDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A",
+      "code": "DGA7G6AB6BFDW102DEC",
+      "price": 454800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6ab6bfdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 454800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6AW6BFDW102DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6A（ホワイト）",
+      "code": "DGA7G6AW6BFDW102DEC",
+      "price": 454800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6aw6bfdw102dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 454800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-FGA7G70G8BDDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE FG-A7G70",
+      "code": "FGA7G70G8BDDW101DECWA",
+      "price": 454800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-fga7g70g8bddw101decwa/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 454800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-FZI5A70G8BGDW101DECWA",
+      "brand": "G TUNE",
+      "name": "G TUNE FZ-I5A70",
+      "code": "FZI5A70G8BGDW101DECWA",
+      "price": 454800,
+      "cpu": "Core Ultra 5 250K Plus",
+      "gpu": "RX 9070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-fzi5a70g8bgdw101decwa/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 454800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB6BDDW101DECEFTP",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（タルコフ動作確認済みPC）",
+      "code": "DGA7A6XB6BDDW101DECEFTP",
+      "price": 459800,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RX 9060 XT",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb6bddw101deceftp/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 459800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6TB7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6T",
+      "code": "DGI5G6TB7BDDW101DEC",
+      "price": 459800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6tb7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 459800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI5G6TW7BDDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I5G6T（ホワイト）",
+      "code": "DGI5G6TW7BDDW101DEC",
+      "price": 459800,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi5g6tw7bddw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 459800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XB6BFDW105DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X",
+      "code": "DGA7A6XB6BFDW105DEC",
+      "price": 464800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xb6bfdw105dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 464800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7A6XW6BFDW105DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7A6X（ホワイト）",
+      "code": "DGA7A6XW6BFDW105DEC",
+      "price": 464800,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RX 9060 XT",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7a6xw6bfdw105dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 464800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGA7G6TW6BFDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A7G6T（ホワイト）",
+      "code": "DGA7G6TW6BFDW101DEC",
+      "price": 499800,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g6tw6bfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 499800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G70B8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G70",
+      "code": "DGI7G70B8BGDW101DEC",
+      "price": 524800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g70b8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 524800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "mouse-DGI7G70W8BGDW101DEC",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-I7G70（ホワイト）",
+      "code": "DGI7G70W8BGDW101DEC",
+      "price": 524800,
+      "cpu": "Core Ultra 7 270K Plus",
+      "gpu": "RTX 5070",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dgi7g70w8bgdw101dec/",
+      "stock": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 524800
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    }
+  ]
+}

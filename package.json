@@ -1,0 +1,1 @@
+{"dependencies":{"cheerio":"^1.0.0"},"description":"RigGrid public rig feed collector (no API keys). Fetches Dospara GALLERIA + Mouse Computer NEXTGEAR/G TUNE listings and writes public/data/public_rigs.json.","name":"riggrid-realtime-feed","private":true,"scripts":{"fetch":"node scripts/fetch-rigs.mjs"},"type":"module","version":"1.0.0"}
