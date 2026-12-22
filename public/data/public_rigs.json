@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T08:22:28+09:00",
+  "updatedAt": "2026-12-22T12:46:52+09:00",
   "sources": [
     {
       "brand": "GALLERIA",
       "ok": true,
       "count": 16,
-      "fetchedAt": "2026-12-22T08:22:28+09:00"
+      "fetchedAt": "2026-12-22T12:46:52+09:00"
     },
     {
       "brand": "NEXTGEAR/G TUNE",
       "ok": true,
-      "count": 177,
-      "fetchedAt": "2026-12-22T08:22:28+09:00"
+      "count": 178,
+      "fetchedAt": "2026-12-22T12:46:52+09:00"
     }
   ],
   "sales": [
@@ -126,7 +126,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "dospara-MC27714",
@@ -1176,6 +1176,27 @@
         }
       ],
       "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "mouse-DGA5G60B5BADW101DECFF14",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5G60（ファイナルファンタジーXIV推奨PC）",
+      "code": "DGA5G60B5BADW101DECFF14",
+      "price": 284900,
+      "cpu": "Ryzen 5 4500",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5g60b5badw101decff14/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 284900
+        }
+      ],
+      "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22"
     },
     {
@@ -3150,6 +3171,27 @@
         }
       ],
       "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "mouse-DGA5A6XB6BDDW101DECFF14",
+      "brand": "G TUNE",
+      "name": "G TUNE DG-A5A6X（ファイナルファンタジーXIV推奨PC）",
+      "code": "DGA5A6XB6BDDW101DECFF14",
+      "price": 409800,
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RX 9060 XT",
+      "memory": 32,
+      "storage": 1024,
+      "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga5a6xb6bddw101decff14/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 409800
+        }
+      ],
+      "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22"
     },
     {
