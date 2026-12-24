@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T08:25:24+09:00",
+  "updatedAt": "2026-12-24T12:46:15+09:00",
   "sources": [
     {
       "brand": "GALLERIA",
       "ok": true,
-      "count": 15,
-      "fetchedAt": "2026-12-24T08:25:24+09:00"
+      "count": 16,
+      "fetchedAt": "2026-12-24T12:46:15+09:00"
     },
     {
       "brand": "NEXTGEAR/G TUNE",
@@ -252,6 +252,27 @@
         }
       ],
       "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-24"
+    },
+    {
+      "id": "dospara-MC25321",
+      "brand": "GALLERIA",
+      "name": "GALLERIA FGR7M-R56T8G-W Ryzen 7 5700X搭載",
+      "code": "MC25321",
+      "price": 269980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC25321.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "price": 269980
+        }
+      ],
+      "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24"
     },
     {
