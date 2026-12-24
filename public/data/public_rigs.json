@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:46:15+09:00",
+  "updatedAt": "2026-12-24T20:34:40+09:00",
   "sources": [
     {
       "brand": "GALLERIA",
@@ -11,7 +11,7 @@
       "brand": "NEXTGEAR/G TUNE",
       "ok": true,
       "count": 178,
-      "fetchedAt": "2026-12-24T08:25:24+09:00"
+      "fetchedAt": "2026-12-24T20:34:40+09:00"
     }
   ],
   "sales": [
@@ -3982,7 +3982,7 @@
       "memory": 32,
       "storage": 1024,
       "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g70b5bbdw102dec/",
-      "stock": "翌営業日出荷サービス対応",
+      "stock": null,
       "history": [
         {
           "date": "2026-12-19",
@@ -4003,7 +4003,7 @@
       "memory": 32,
       "storage": 1024,
       "url": "https://www.mouse-jp.co.jp/store/g/ggtune-dga7g70w5bbdw102dec/",
-      "stock": "翌営業日出荷サービス対応",
+      "stock": null,
       "history": [
         {
           "date": "2026-12-19",
