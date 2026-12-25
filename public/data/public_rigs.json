@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T12:48:15+09:00",
+  "updatedAt": "2026-12-26T08:22:19+09:00",
   "sources": [
     {
       "brand": "GALLERIA",
       "ok": true,
       "count": 16,
-      "fetchedAt": "2026-12-25T12:48:15+09:00"
+      "fetchedAt": "2026-12-26T08:22:19+09:00"
     },
     {
       "brand": "NEXTGEAR/G TUNE",
       "ok": true,
       "count": 178,
-      "fetchedAt": "2026-12-25T08:27:14+09:00"
+      "fetchedAt": "2026-12-26T08:22:19+09:00"
     }
   ],
   "sales": [
@@ -111,27 +111,6 @@
       "lastSeen": "2026-12-25"
     },
     {
-      "id": "dospara-MC25627",
-      "brand": "GALLERIA",
-      "name": "GALLERIA XGR7M-R56T8G-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
-      "code": "MC25627",
-      "price": 222980,
-      "cpu": "Ryzen 7 5700X",
-      "gpu": "RTX 5060 Ti",
-      "memory": 16,
-      "storage": 500,
-      "url": "https://www.dospara.co.jp/TC30/MC25627.html",
-      "stock": "翌日出荷",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "price": 222980
-        }
-      ],
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-24"
-    },
-    {
       "id": "dospara-MC19376",
       "brand": "GALLERIA",
       "name": "GALLERIA XGR7M-R56-GD Ryzen 7 5700X搭載",
@@ -154,7 +133,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC19377",
@@ -179,7 +158,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC27714",
@@ -204,7 +183,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC20231",
@@ -225,7 +204,32 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
+    },
+    {
+      "id": "dospara-MC25627",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56T8G-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
+      "code": "MC25627",
+      "price": 260030,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060 Ti",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC25627.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 222980
+        },
+        {
+          "date": "2026-12-26",
+          "price": 260030
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC25320",
@@ -246,7 +250,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC25321",
@@ -288,7 +292,7 @@
         }
       ],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC19886",
@@ -309,7 +313,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC20007",
@@ -330,7 +334,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC19899",
@@ -351,7 +355,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC20020",
@@ -372,7 +376,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC25585",
@@ -397,7 +401,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC25575",
@@ -422,7 +426,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC26410",
@@ -489,14 +493,14 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC19355",
       "brand": "GALLERIA",
       "name": "GALLERIA XDR7A-R57T-GD Ryzen 7 9800X3D搭載",
       "code": "MC19355",
-      "price": 579980,
+      "price": 569980,
       "cpu": "Ryzen 7 9800X3D",
       "gpu": "RTX 5070 Ti",
       "memory": 32,
@@ -507,10 +511,14 @@
         {
           "date": "2026-12-19",
           "price": 579980
+        },
+        {
+          "date": "2026-12-26",
+          "price": 569980
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "dospara-MC19923",
@@ -535,7 +543,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA5G5AB5BABW102DEC",
@@ -556,7 +564,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA5G50B5BADW102DEC",
@@ -577,7 +585,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA5G60B5BADW102DEC",
@@ -598,7 +606,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA5G60W5BADW102DEC",
@@ -619,7 +627,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-EGA5G5AW5AABW101DEC",
@@ -640,7 +648,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA5G6AB5BADW102DEC",
@@ -682,7 +690,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA5G60W6BDDW103DEC",
@@ -703,7 +711,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G60B5BBDW104DEC",
@@ -724,7 +732,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G60W5BBDW104DEC",
@@ -745,7 +753,28 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
+    },
+    {
+      "id": "mouse-JGI5G60WHBFDW101DEC",
+      "brand": "NEXTGEAR",
+      "name": "NEXTGEAR JG-I5G60（ホワイト）",
+      "code": "JGI5G60WHBFDW101DEC",
+      "price": 264800,
+      "cpu": "Core Ultra 5 245HX",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.mouse-jp.co.jp/store/g/gngear-jgi5g60whbfdw101dec/",
+      "stock": "翌営業日出荷サービス対応",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price": 264800
+        }
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7A6XB5BBDW104DEC",
@@ -766,7 +795,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G6AB5BBDW102DEC",
@@ -829,7 +858,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-HDA5G60B8ADDW102DEC",
@@ -871,7 +900,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-EGA7G6TW5ABDW101DEC",
@@ -892,7 +921,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70B5BBDW102DEC",
@@ -913,7 +942,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGI5G70BHBFDW101DEC",
@@ -934,7 +963,7 @@
         }
       ],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G6TB6BDDW105DEC",
@@ -955,7 +984,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70B6BDDW105DEC",
@@ -976,7 +1005,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G6TB6BFDW105DEC",
@@ -1018,7 +1047,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70B6BFDW105DEC",
@@ -1039,7 +1068,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70W6BFDW105DEC",
@@ -1060,7 +1089,7 @@
         }
       ],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70B6BDDW106DEC",
@@ -1081,7 +1110,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70W6BDDW106DEC",
@@ -1102,7 +1131,7 @@
         }
       ],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G6TB5BBDW103DECVKET",
@@ -1123,7 +1152,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-EGA7G70W6ADDW102DEC",
@@ -1144,7 +1173,7 @@
         }
       ],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGA7G70B6BFDW106DEC",
@@ -1165,7 +1194,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-JGI5G7LBHBFDW101DEC",
@@ -1207,7 +1236,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-HDA7A7XB8AFDW103DEC",
@@ -1249,7 +1278,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60B5BADW103DECALWA",
@@ -1270,7 +1299,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60B5BADW102DECALWA",
@@ -1291,7 +1320,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60B8BFDW103DECRISE",
@@ -1312,7 +1341,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60B5BADW101DECFF14",
@@ -1333,7 +1362,7 @@
         }
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A50B5BADW101DEC",
@@ -1354,7 +1383,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A50W5BADW101DEC",
@@ -1375,7 +1404,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G50B5BADW101DEC",
@@ -1396,7 +1425,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G50W5BADW101DEC",
@@ -1417,7 +1446,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60B5BADW101DECAL",
@@ -1438,7 +1467,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60B8BFDW103DECWA",
@@ -1459,7 +1488,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60B5BADW101DEC",
@@ -1480,7 +1509,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60W5BADW101DEC",
@@ -1501,7 +1530,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A50B5BBDW101DEC",
@@ -1522,7 +1551,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A50W5BBDW101DEC",
@@ -1543,7 +1572,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G50B5BBDW101DEC",
@@ -1564,7 +1593,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G50W5BBDW101DEC",
@@ -1585,7 +1614,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A60B5BADW101DEC",
@@ -1606,7 +1635,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A60W5BADW101DEC",
@@ -1627,7 +1656,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60B5BBDW101DEC",
@@ -1648,7 +1677,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60W5BBDW101DEC",
@@ -1669,7 +1698,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A50B6BDDW101DEC",
@@ -1690,7 +1719,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A50W6BDDW101DEC",
@@ -1711,7 +1740,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A6XB5BADW102DEC",
@@ -1732,7 +1761,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A6XW5BADW102DEC",
@@ -1753,7 +1782,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G6AB5BADW101DEC",
@@ -1774,7 +1803,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G6AW5BADW101DEC",
@@ -1795,7 +1824,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TB5BBDW102DECRISE",
@@ -1816,7 +1845,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G50B6BDDW101DEC",
@@ -1837,7 +1866,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G50W6BDDW101DEC",
@@ -1858,7 +1887,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60B7BDDW101DEC",
@@ -1879,7 +1908,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60W7BDDW101DEC",
@@ -1900,7 +1929,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6TB7BDDW102DECWA",
@@ -1921,7 +1950,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60B6BDDW101DEC",
@@ -1942,7 +1971,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G60W6BDDW101DEC",
@@ -1963,7 +1992,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60B5BBDW101DEC",
@@ -1984,7 +2013,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60W5BBDW101DEC",
@@ -2005,7 +2034,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AB5BBDW101DEC",
@@ -2026,7 +2055,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AW5BBDW101DEC",
@@ -2047,7 +2076,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TB5BBDW101DECWA",
@@ -2068,7 +2097,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60B8BFDW103DECALWA",
@@ -2089,7 +2118,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A60B6BDDW101DEC",
@@ -2110,7 +2139,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A60W6BDDW101DEC",
@@ -2131,7 +2160,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G6AB6BDDW101DEC",
@@ -2152,7 +2181,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G6AW6BDDW101DEC",
@@ -2173,7 +2202,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB5BBDW102DEC",
@@ -2194,7 +2223,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XW5BBDW102DEC",
@@ -2215,7 +2244,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A6XB6BDDW102DEC",
@@ -2236,7 +2265,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A6XW6BDDW102DEC",
@@ -2257,7 +2286,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A50B6BDDW101DEC",
@@ -2278,7 +2307,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A50W6BDDW101DEC",
@@ -2299,7 +2328,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G50B6BDDW101DEC",
@@ -2320,7 +2349,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G50W6BDDW101DEC",
@@ -2341,7 +2370,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A60B7BDDW101DEC",
@@ -2362,7 +2391,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A60W7BDDW101DEC",
@@ -2383,7 +2412,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G70B8BGDW102DECRISE",
@@ -2404,7 +2433,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6AB7BDDW101DEC",
@@ -2425,7 +2454,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6AW7BDDW101DEC",
@@ -2446,7 +2475,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60B6BDDW101DEC",
@@ -2467,7 +2496,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60W6BDDW101DEC",
@@ -2488,7 +2517,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TB5BBDW102DECALWA",
@@ -2509,7 +2538,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A6XB7BDDW102DEC",
@@ -2530,7 +2559,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A6XW7BDDW102DEC",
@@ -2551,7 +2580,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60B8BGDW101DEC",
@@ -2572,7 +2601,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G60W8BGDW101DEC",
@@ -2593,7 +2622,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60B5BBDW101DECEFTP",
@@ -2614,7 +2643,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60B6BDDW101DEC",
@@ -2635,7 +2664,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60W6BDDW101DEC",
@@ -2656,7 +2685,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60B6BFDW101DEC",
@@ -2677,7 +2706,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60W6BFDW101DEC",
@@ -2698,7 +2727,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G60B7BDDW101DEC",
@@ -2719,7 +2748,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G60W7BDDW101DEC",
@@ -2740,7 +2769,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G70B8BGDW102DECRISE",
@@ -2761,7 +2790,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G50B6BDDW102DEC",
@@ -2782,7 +2811,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G50W6BDDW102DEC",
@@ -2803,7 +2832,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TB5BBDW101DECALWA",
@@ -2824,7 +2853,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G70B5BBDW101DECWA",
@@ -2845,7 +2874,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB5BBDW101DECEFTP",
@@ -2866,7 +2895,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60B6BFDW101DEC",
@@ -2887,7 +2916,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60W6BFDW101DEC",
@@ -2908,7 +2937,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60B6BDDW102DEC",
@@ -2929,7 +2958,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60W6BDDW102DEC",
@@ -2950,7 +2979,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AB6BDDW101DEC",
@@ -2971,7 +3000,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AW6BDDW101DEC",
@@ -2992,7 +3021,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A60B8BGDW101DEC",
@@ -3013,7 +3042,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A60W8BGDW101DEC",
@@ -3034,7 +3063,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6AB8BGDW101DEC",
@@ -3055,7 +3084,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6AW8BGDW101DEC",
@@ -3076,7 +3105,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G60B8BGDW101DEC",
@@ -3097,7 +3126,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G60W8BGDW101DEC",
@@ -3118,7 +3147,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB6BDDW103DEC",
@@ -3139,7 +3168,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XW6BDDW103DEC",
@@ -3160,7 +3189,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AB6BFDW101DEC",
@@ -3181,7 +3210,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AW6BFDW101DEC",
@@ -3202,7 +3231,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A6XB8BGDW102DEC",
@@ -3223,7 +3252,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5A6XW8BGDW102DEC",
@@ -3244,7 +3273,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A60B7BDDW101DEC",
@@ -3265,7 +3294,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A60W7BDDW101DEC",
@@ -3286,7 +3315,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A6XB6BDDW101DECEFTP",
@@ -3307,7 +3336,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A6XB6BDDW101DECFF14",
@@ -3328,7 +3357,7 @@
         }
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60B6BDDW102DEC",
@@ -3349,7 +3378,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60W6BDDW102DEC",
@@ -3370,7 +3399,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB6BFDW104DEC",
@@ -3391,7 +3420,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XW6BFDW104DEC",
@@ -3412,7 +3441,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G6AB7BDDW101DEC",
@@ -3433,7 +3462,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G6AW7BDDW101DEC",
@@ -3454,7 +3483,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AB6BDDW102DEC",
@@ -3475,7 +3504,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AW6BDDW102DEC",
@@ -3496,7 +3525,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A60B6BDDW101DECEFTP",
@@ -3517,7 +3546,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G6TB5BADW101DEC",
@@ -3538,7 +3567,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5G6TW5BADW101DEC",
@@ -3559,7 +3588,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A7AB5BBDW102DEC",
@@ -3580,7 +3609,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A7AW5BBDW102DEC",
@@ -3601,7 +3630,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6TB8BFDW101DECWA",
@@ -3622,7 +3651,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6TW8BFDW101DECWA",
@@ -3643,7 +3672,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A60B8BGDW101DEC",
@@ -3664,7 +3693,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A60W8BGDW101DEC",
@@ -3685,7 +3714,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A6XB7BDDW102DEC",
@@ -3706,7 +3735,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A6XW7BDDW102DEC",
@@ -3727,7 +3756,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB6BDDW104DEC",
@@ -3748,7 +3777,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XW6BDDW104DEC",
@@ -3769,7 +3798,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A6XB8BGDW102DEC",
@@ -3790,7 +3819,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7A6XW8BGDW102DEC",
@@ -3811,7 +3840,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G6AB8BGDW101DEC",
@@ -3832,7 +3861,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G6AW8BGDW101DEC",
@@ -3853,7 +3882,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60B6BFDW102DEC",
@@ -3874,7 +3903,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G60W6BFDW102DEC",
@@ -3895,7 +3924,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G70B5BBDW101DECALWA",
@@ -3916,7 +3945,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TB5BBDW101DEC",
@@ -3937,7 +3966,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TW5BBDW101DEC",
@@ -3958,7 +3987,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A7AB6BDDW101DEC",
@@ -3979,7 +4008,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA5A7AW6BDDW101DEC",
@@ -4000,7 +4029,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60B6BFDW102DEC",
@@ -4021,7 +4050,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A60W6BFDW102DEC",
@@ -4042,7 +4071,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G70B5BBDW102DEC",
@@ -4063,7 +4092,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G70W5BBDW102DEC",
@@ -4084,7 +4113,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-FGA7A70G8BFDW101DECWA",
@@ -4105,7 +4134,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-FGA7G6TG8BDDW101DECWA",
@@ -4126,7 +4155,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB6BFDW106DEC",
@@ -4147,7 +4176,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XW6BFDW106DEC",
@@ -4168,7 +4197,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AB6BFDW102DEC",
@@ -4189,7 +4218,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6AW6BFDW102DEC",
@@ -4210,7 +4239,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-FGA7G70G8BDDW101DECWA",
@@ -4231,7 +4260,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-FZI5A70G8BGDW101DECWA",
@@ -4252,7 +4281,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB6BDDW101DECEFTP",
@@ -4273,7 +4302,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6TB7BDDW101DEC",
@@ -4294,7 +4323,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI5G6TW7BDDW101DEC",
@@ -4315,7 +4344,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7A6XB6BFDW105DEC",
@@ -4357,7 +4386,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGA7G6TW6BFDW101DEC",
@@ -4378,7 +4407,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G70B8BGDW101DEC",
@@ -4399,7 +4428,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     {
       "id": "mouse-DGI7G70W8BGDW101DEC",
@@ -4420,7 +4449,7 @@
         }
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     }
   ]
 }
