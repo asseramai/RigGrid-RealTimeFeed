@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T08:27:14+09:00",
+  "updatedAt": "2026-12-25T12:48:15+09:00",
   "sources": [
     {
       "brand": "GALLERIA",
       "ok": true,
       "count": 16,
-      "fetchedAt": "2026-12-25T08:27:14+09:00"
+      "fetchedAt": "2026-12-25T12:48:15+09:00"
     },
     {
       "brand": "NEXTGEAR/G TUNE",
@@ -17,27 +17,15 @@
   "sales": [
     {
       "brand": "GALLERIA",
-      "name": "対象新品パソコンのメモリ16GB➡32GBアップグレードが半額‼",
-      "endsAt": "2026-12-25T10:59:00+09:00",
-      "url": "https://www.dospara.co.jp/event/pc-purchase-support.html"
-    },
-    {
-      "brand": "GALLERIA",
-      "name": "新品パソコンと同時購入で指定モニターが半額！",
-      "endsAt": "2026-12-25T10:59:00+09:00",
-      "url": "https://www.dospara.co.jp/event/pc-monitor-set.html"
-    },
-    {
-      "brand": "GALLERIA",
-      "name": "AMD フォトグランプリ 2026",
-      "endsAt": "2026-12-26T23:59:00+09:00",
-      "url": "https://amd-heroes.jp/sp/Photo_campaign_2026Q4/"
-    },
-    {
-      "brand": "GALLERIA",
       "name": "GALLERIA WINTER CAMPAIGN",
       "endsAt": "2027-01-05T10:59:00+09:00",
       "url": "https://www.dospara.co.jp/gamepc/galleria-winter-camp-2026.html"
+    },
+    {
+      "brand": "GALLERIA",
+      "name": "対象新品パソコンのメモリ16GB➡32GBアップグレードが半額‼",
+      "endsAt": "2027-01-08T10:59:00+09:00",
+      "url": "https://www.dospara.co.jp/event/pc-purchase-support.html"
     },
     {
       "brand": "GALLERIA",
@@ -47,7 +35,7 @@
     },
     {
       "brand": "GALLERIA",
-      "name": "12月18日（金）更新 PCパーツ セットがお買い得！",
+      "name": "12月25日（金）更新 PCパーツ セットがお買い得！",
       "endsAt": null,
       "url": "https://www.dospara.co.jp/contents/parts-set-discount.html"
     },
@@ -62,12 +50,6 @@
       "name": "PCパーツ・周辺機器 数量限定週替わりSALE",
       "endsAt": null,
       "url": "https://www.dospara.co.jp/event/diy_parts_accessory.html"
-    },
-    {
-      "brand": "GALLERIA",
-      "name": "VALORANT Challengers Japan 2026 大会協賛モデル",
-      "endsAt": null,
-      "url": "https://www.dospara.co.jp/gamepc/valorant-challengers-japan.html"
     },
     {
       "brand": "GALLERIA",
@@ -129,27 +111,6 @@
       "lastSeen": "2026-12-25"
     },
     {
-      "id": "dospara-MC27714",
-      "brand": "GALLERIA",
-      "name": "GALLERIA XGR7M-R56-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
-      "code": "MC27714",
-      "price": 212980,
-      "cpu": "Ryzen 7 5700X",
-      "gpu": "RTX 5060",
-      "memory": 16,
-      "storage": 500,
-      "url": "https://www.dospara.co.jp/TC30/MC27714.html",
-      "stock": "翌日出荷",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "price": 212980
-        }
-      ],
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
-    },
-    {
       "id": "dospara-MC25627",
       "brand": "GALLERIA",
       "name": "GALLERIA XGR7M-R56T8G-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
@@ -175,7 +136,7 @@
       "brand": "GALLERIA",
       "name": "GALLERIA XGR7M-R56-GD Ryzen 7 5700X搭載",
       "code": "MC19376",
-      "price": 229980,
+      "price": 234980,
       "cpu": "Ryzen 7 5700X",
       "gpu": "RTX 5060",
       "memory": 16,
@@ -186,6 +147,10 @@
         {
           "date": "2026-12-19",
           "price": 229980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 234980
         }
       ],
       "firstSeen": "2026-12-19",
@@ -196,7 +161,7 @@
       "brand": "GALLERIA",
       "name": "GALLERIA XGR7M-R56-WL Ryzen 7 5700X搭載",
       "code": "MC19377",
-      "price": 229980,
+      "price": 234980,
       "cpu": "Ryzen 7 5700X",
       "gpu": "RTX 5060",
       "memory": 16,
@@ -207,6 +172,35 @@
         {
           "date": "2026-12-19",
           "price": 229980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 234980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-25"
+    },
+    {
+      "id": "dospara-MC27714",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XGR7M-R56-GD Ryzen 7 5700X/LEDファン標準搭載モデル",
+      "code": "MC27714",
+      "price": 237980,
+      "cpu": "Ryzen 7 5700X",
+      "gpu": "RTX 5060",
+      "memory": 16,
+      "storage": 500,
+      "url": "https://www.dospara.co.jp/TC30/MC27714.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 212980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 237980
         }
       ],
       "firstSeen": "2026-12-19",
@@ -280,7 +274,7 @@
       "brand": "GALLERIA",
       "name": "GALLERIA XPR7A-R56T8G-GD Ryzen 7 7700搭載",
       "code": "MC19888",
-      "price": 299980,
+      "price": 289980,
       "cpu": "Ryzen 7 7700",
       "gpu": "RTX 5060 Ti",
       "memory": 16,
@@ -290,31 +284,10 @@
       "history": [
         {
           "date": "2026-12-25",
-          "price": 299980
+          "price": 289980
         }
       ],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25"
-    },
-    {
-      "id": "dospara-MC25585",
-      "brand": "GALLERIA",
-      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 7700/LEDファン標準搭載モデル",
-      "code": "MC25585",
-      "price": 332980,
-      "cpu": "Ryzen 7 7700",
-      "gpu": "RTX 5070",
-      "memory": 16,
-      "storage": 1024,
-      "url": "https://www.dospara.co.jp/TC30/MC25585.html",
-      "stock": "翌日出荷",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "price": 332980
-        }
-      ],
-      "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-25"
     },
     {
@@ -360,27 +333,6 @@
       "lastSeen": "2026-12-25"
     },
     {
-      "id": "dospara-MC25575",
-      "brand": "GALLERIA",
-      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 9700X/LEDファン標準搭載モデル",
-      "code": "MC25575",
-      "price": 352980,
-      "cpu": "Ryzen 7 9700X",
-      "gpu": "RTX 5070",
-      "memory": 16,
-      "storage": 1024,
-      "url": "https://www.dospara.co.jp/TC30/MC25575.html",
-      "stock": "翌日出荷",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "price": 352980
-        }
-      ],
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-25"
-    },
-    {
       "id": "dospara-MC19899",
       "brand": "GALLERIA",
       "name": "GALLERIA XPR7A-R57-GD Ryzen 7 9700X搭載",
@@ -417,6 +369,56 @@
         {
           "date": "2026-12-19",
           "price": 369980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-25"
+    },
+    {
+      "id": "dospara-MC25585",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 7700/LEDファン標準搭載モデル",
+      "code": "MC25585",
+      "price": 371980,
+      "cpu": "Ryzen 7 7700",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC25585.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 332980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 371980
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-25"
+    },
+    {
+      "id": "dospara-MC25575",
+      "brand": "GALLERIA",
+      "name": "GALLERIA XPR7A-R57-GD Ryzen 7 9700X/LEDファン標準搭載モデル",
+      "code": "MC25575",
+      "price": 391980,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5070",
+      "memory": 16,
+      "storage": 1024,
+      "url": "https://www.dospara.co.jp/TC30/MC25575.html",
+      "stock": "翌日出荷",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 352980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 391980
         }
       ],
       "firstSeen": "2026-12-19",
@@ -469,7 +471,7 @@
       "brand": "GALLERIA",
       "name": "GALLERIA XA7C-R57T-W Intel Core Ultra 7 270K Plus搭載 スペシャルエディション",
       "code": "MC26411",
-      "price": 449980,
+      "price": 484980,
       "cpu": "Core Ultra 7 270K Plus",
       "gpu": "RTX 5070 Ti",
       "memory": 16,
@@ -480,6 +482,10 @@
         {
           "date": "2026-12-19",
           "price": 449980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 484980
         }
       ],
       "firstSeen": "2026-12-19",
@@ -511,7 +517,7 @@
       "brand": "GALLERIA",
       "name": "GALLERIA XDR7A-R58-GD Ryzen 7 9800X3D搭載",
       "code": "MC19923",
-      "price": 669980,
+      "price": 659980,
       "cpu": "Ryzen 7 9800X3D",
       "gpu": "RTX 5080",
       "memory": 32,
@@ -522,6 +528,10 @@
         {
           "date": "2026-12-19",
           "price": 669980
+        },
+        {
+          "date": "2026-12-25",
+          "price": 659980
         }
       ],
       "firstSeen": "2026-12-19",
