@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T08:20:16+09:00",
+  "updatedAt": "2027-01-02T20:20:41+09:00",
   "sources": [
     {
       "brand": "GALLERIA",
       "ok": true,
       "count": 16,
-      "fetchedAt": "2027-01-02T08:20:16+09:00"
+      "fetchedAt": "2027-01-02T20:20:41+09:00"
     },
     {
       "brand": "NEXTGEAR/G TUNE",
@@ -273,7 +273,7 @@
         }
       ],
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "dospara-MC25627",
@@ -558,7 +558,7 @@
         }
       ],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "dospara-MC26410",
